@@ -1,0 +1,14 @@
+# Jaal theme: warm paper tones (cream page, tan sidebar, amber accent), high-contrast text.
+[theme]
+base = "light"
+primaryColor = "#C2811E"
+backgroundColor = "#FAF6EC"
+secondaryBackgroundColor = "#F1EBDB"
+textColor = "#1B1D22"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
