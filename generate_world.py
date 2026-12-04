@@ -4,12 +4,13 @@ Writes data/world.json (what the tool sees) and data/answer_key.json (ground tru
 read ONLY by evaluate.py). Everything is made up: .example domains, documentation IP
 ranges, invalid phone numbers (+91-00000-xxxxx), and UPI handles on fake PSP suffixes.
 """
-import json, random, hashlib, string
+import json, os, random, hashlib, string
 from datetime import date, timedelta
 from pathlib import Path
 
-rng = random.Random(7)
-DATA = Path(__file__).parent / "data"
+SEED = int(os.environ.get("JAAL_SEED", 7))   # default 7 = the committed world; override for held-out tests
+rng = random.Random(SEED)
+DATA = Path(os.environ.get("JAAL_OUT", Path(__file__).parent / "data"))
 IND, LINKS, KEY, _seen = [], [], {}, {}
 _used_ips, _used_domains = set(), set()
 NONE = "NONE"  # benign, or shared tooling that does not identify one campaign
