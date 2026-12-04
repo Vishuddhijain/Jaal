@@ -1,0 +1,109 @@
+{
+  "calibration": {
+    "bins": [
+      {
+        "bin": "0.5-0.6",
+        "links": 373,
+        "mean_confidence": 0.563,
+        "observed_precision": 1.0
+      },
+      {
+        "bin": "0.6-0.7",
+        "links": 2090,
+        "mean_confidence": 0.669,
+        "observed_precision": 1.0
+      },
+      {
+        "bin": "0.7-0.8",
+        "links": 2541,
+        "mean_confidence": 0.746,
+        "observed_precision": 1.0
+      },
+      {
+        "bin": "0.8-0.9",
+        "links": 2211,
+        "mean_confidence": 0.851,
+        "observed_precision": 1.0
+      },
+      {
+        "bin": "0.9-1.0",
+        "links": 915,
+        "mean_confidence": 0.933,
+        "observed_precision": 1.0
+      }
+    ],
+    "ece": 0.233
+  },
+  "campaign_recovery_all_types": {
+    "precision": 0.9508,
+    "recall": 0.8809,
+    "f1": 0.9145
+  },
+  "campaign_recovery_domains": {
+    "precision": 0.9285,
+    "recall": 0.8333,
+    "f1": 0.8783
+  },
+  "mixed_all_indicators": {
+    "precision": 0.9155,
+    "recall": 0.9187,
+    "f1": 0.9171
+  },
+  "per_campaign": {
+    "CAMP-COURIER": {
+      "domains": 32,
+      "split": {
+        "campaign-05": 27,
+        "unattributed": 5
+      }
+    },
+    "CAMP-ECHALLAN": {
+      "domains": 36,
+      "split": {
+        "campaign-04": 28,
+        "unattributed": 8
+      }
+    },
+    "CAMP-KYC": {
+      "domains": 34,
+      "split": {
+        "unattributed": 4,
+        "campaign-02": 30
+      }
+    },
+    "CAMP-LOANAPP": {
+      "domains": 30,
+      "split": {
+        "campaign-06": 27,
+        "unattributed": 3
+      }
+    },
+    "CAMP-POWERBILL": {
+      "domains": 30,
+      "split": {
+        "campaign-03": 30
+      }
+    },
+    "CAMP-TASKJOB": {
+      "domains": 38,
+      "split": {
+        "campaign-01": 38
+      }
+    }
+  },
+  "benign_total": 152,
+  "benign_wrongly_attributed": 0,
+  "legit_domains_total": 84,
+  "legit_domains_wrongly_attributed": 0,
+  "seed_sweep": {
+    "seeds": 373,
+    "scam_seeds_with_results": 289,
+    "mean_precision": 1.0,
+    "mean_recall": 0.8549,
+    "benign_domain_seeds": 84,
+    "benign_seed_leaks": 0,
+    "mean_ms": 1.04,
+    "max_ms": 3.5
+  },
+  "indicators": 479
+}

@@ -1,0 +1,703 @@
+{
+  "found": true,
+  "seed": "echallan.dues60@testpay",
+  "seed_type": "upi",
+  "summary": "Starting from echallan.dues60@testpay, Jaal found 28 websites that are likely part of one operation (looks like: E-challan / traffic fine). They were first seen between 2026-10-06 and 2026-11-18, about 4.6 new addresses a week. The addresses keep changing, but the sites reuse 3 payment handle(s), 2 phone number(s) and 1 site template(s), which is how they were linked. Some sites are linked only through a chain of 3 steps, so rotation alone will not hide them. 3 weaker clue(s) (such as shared hosting with ordinary sites) were NOT used to link anything.",
+  "do_first": [
+    "Hosting providers and domain registrars: Review and suspend the listed domain names (28 item(s): challan-status-1189.example, challan-status-1368.example, challan-status-6636.example and 25 more).",
+    "Banks / payment service providers (via NPCI): Review and flag these payee handles (3 item(s): echallan.dues16@exampleupi, echallan.dues60@testpay, echallan.dues78@exampleupi).",
+    "Telecom operators and messaging platforms (report via Chakshu on Sanchar Saathi): Review these numbers and channels (2 item(s): +91-00000-57931, +91-00000-86387).",
+    "Police / I4C (cybercrime.gov.in, helpline 1930): file or attach this case file (28 domains, 16 shared indicators)."
+  ],
+  "profile": {
+    "likely_theme": "E-challan / traffic fine",
+    "domains": 28,
+    "first_seen": "2026-10-06",
+    "last_seen": "2026-11-18",
+    "active_days": 43,
+    "new_domains_per_week": 4.6,
+    "shared_identifiers": {
+      "kit": [
+        "sha256:c4936b66f8b5a4e8a0367b16"
+      ],
+      "phone": [
+        "+91-00000-57931",
+        "+91-00000-86387"
+      ],
+      "upi": [
+        "echallan.dues16@exampleupi",
+        "echallan.dues60@testpay",
+        "echallan.dues78@exampleupi"
+      ],
+      "ip": [
+        "198.51.100.142",
+        "198.51.100.165",
+        "198.51.100.26",
+        "198.51.100.50",
+        "198.51.100.97"
+      ],
+      "tracker": [
+        "G-4KFEL3GU",
+        "G-CSBPCDP3",
+        "G-EIW8UO9B"
+      ],
+      "cert": [
+        "SHA1:68:2F:FA:D6:97:25:4F:C9:77:42:7D:DE:DE:51:B7:D8:0E:C9:D0:C0",
+        "SHA1:DB:63:57:5D:54:3D:6A:D2:7E:6B:6D:1D:7C:03:0F:03:64:76:07:A3"
+      ]
+    },
+    "top_registrars": [
+      [
+        "ExampleReg A",
+        19
+      ],
+      [
+        "ExampleReg B",
+        7
+      ]
+    ],
+    "page_text_flags": 1
+  },
+  "indicators": [
+    {
+      "type": "domain",
+      "value": "challan-status-6636.example",
+      "confidence": 0.79,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-10-25",
+      "evidence": "Directly uses the seed: UPI payee handle echallan.dues60@testpay appears on 9 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "traffic-fine-8107.example",
+      "confidence": 0.79,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-10-21",
+      "last_seen": "2026-10-30",
+      "evidence": "Directly uses the seed: UPI payee handle echallan.dues60@testpay appears on 9 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "rto-dues-3142.example",
+      "confidence": 0.79,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-10-22",
+      "last_seen": "2026-10-29",
+      "evidence": "Directly uses the seed: UPI payee handle echallan.dues60@testpay appears on 9 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "rto-dues-1930.example",
+      "confidence": 0.79,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-10-23",
+      "last_seen": "2026-10-27",
+      "evidence": "Directly uses the seed: UPI payee handle echallan.dues60@testpay appears on 9 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "traffic-fine-4665.example",
+      "confidence": 0.79,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-10-25",
+      "last_seen": "2026-10-29",
+      "evidence": "Directly uses the seed: UPI payee handle echallan.dues60@testpay appears on 9 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "challan-status-1189.example",
+      "confidence": 0.79,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-11-01",
+      "evidence": "Directly uses the seed: UPI payee handle echallan.dues60@testpay appears on 9 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "challan-status-9944.example",
+      "confidence": 0.79,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-10-30",
+      "last_seen": "2026-11-08",
+      "evidence": "Directly uses the seed: UPI payee handle echallan.dues60@testpay appears on 9 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "traffic-fine-2269.example",
+      "confidence": 0.79,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-15",
+      "evidence": "Directly uses the seed: UPI payee handle echallan.dues60@testpay appears on 9 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "challan-status-8640.example",
+      "confidence": 0.79,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-11-18",
+      "evidence": "Directly uses the seed: UPI payee handle echallan.dues60@testpay appears on 9 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "rto-dues-4374.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-07",
+      "last_seen": "2026-10-13",
+      "evidence": "challan-status-6636.example to rto-dues-4374.example (pair score 0.89): phone number +91-00000-57931 appears on 11 domains here (confidence 0.76, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "echallan-pay-8996.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-10-21",
+      "evidence": "challan-status-6636.example to echallan-pay-8996.example (pair score 0.938): phone number +91-00000-57931 appears on 11 domains here (confidence 0.76, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "vahan-challan-9493.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-10-21",
+      "evidence": "challan-status-6636.example to vahan-challan-9493.example (pair score 0.89): phone number +91-00000-57931 appears on 11 domains here (confidence 0.76, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "echallan-pay-4744.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-10-30",
+      "evidence": "challan-status-6636.example to echallan-pay-4744.example (pair score 0.89): phone number +91-00000-57931 appears on 11 domains here (confidence 0.76, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "vahan-challan-2465.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-11-01",
+      "evidence": "challan-status-6636.example to vahan-challan-2465.example (pair score 0.89): phone number +91-00000-57931 appears on 11 domains here (confidence 0.76, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "vahan-challan-8302.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-30",
+      "last_seen": "2026-11-06",
+      "evidence": "challan-status-6636.example to vahan-challan-8302.example (pair score 0.89): phone number +91-00000-57931 appears on 11 domains here (confidence 0.76, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "challan-status-1368.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-11-07",
+      "evidence": "traffic-fine-4665.example to challan-status-1368.example (pair score 0.903): TLS certificate SHA1:DB:63:57:5D:54:3D:6A:D2:7E:6B:6D:1D:7C:03:0F:03:64:76:07:A3 appears on 3 domains here (confidence 0.79, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "echallan-pay-9404.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-11-03",
+      "last_seen": "2026-11-11",
+      "evidence": "rto-dues-3142.example to echallan-pay-9404.example (pair score 0.922): UPI payee handle echallan.dues78@exampleupi appears on 7 domains here (confidence 0.83, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "echallan-pay-8763.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-11-10",
+      "evidence": "traffic-fine-8107.example to echallan-pay-8763.example (pair score 0.941): phone number +91-00000-86387 appears on 9 domains here (confidence 0.77, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "echallan-pay-2479.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-11-13",
+      "evidence": "challan-status-6636.example to echallan-pay-2479.example (pair score 0.89): phone number +91-00000-57931 appears on 11 domains here (confidence 0.76, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "traffic-fine-9011.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-06",
+      "last_seen": "2026-10-12",
+      "evidence": "traffic-fine-8107.example to traffic-fine-9011.example (pair score 0.982): UPI payee handle echallan.dues16@exampleupi appears on 7 domains here (confidence 0.83, strong).; phone number +91-00000-86387 appears on 9 domains here (confidence 0.77, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "traffic-fine-5056.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-08",
+      "last_seen": "2026-10-14",
+      "evidence": "traffic-fine-8107.example to traffic-fine-5056.example (pair score 0.922): UPI payee handle echallan.dues16@exampleupi appears on 7 domains here (confidence 0.83, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "traffic-fine-8017.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-24",
+      "last_seen": "2026-10-27",
+      "evidence": "traffic-fine-8107.example to traffic-fine-8017.example (pair score 0.895): phone number +91-00000-86387 appears on 9 domains here (confidence 0.77, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "challan-status-9289.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-31",
+      "last_seen": "2026-11-08",
+      "evidence": "traffic-fine-8107.example to challan-status-9289.example (pair score 0.982): UPI payee handle echallan.dues16@exampleupi appears on 7 domains here (confidence 0.83, strong).; phone number +91-00000-86387 appears on 9 domains here (confidence 0.77, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "vahan-challan-2718.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-11-04",
+      "last_seen": "2026-11-10",
+      "evidence": "traffic-fine-8107.example to vahan-challan-2718.example (pair score 0.982): UPI payee handle echallan.dues16@exampleupi appears on 7 domains here (confidence 0.83, strong).; phone number +91-00000-86387 appears on 9 domains here (confidence 0.77, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "echallan-pay-1994.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-08",
+      "last_seen": "2026-10-16",
+      "evidence": "traffic-fine-8107.example to echallan-pay-1994.example (pair score 0.844): phone number +91-00000-86387 appears on 9 domains here (confidence 0.77, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "vahan-challan-5619.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-10",
+      "last_seen": "2026-10-13",
+      "evidence": "rto-dues-3142.example to vahan-challan-5619.example (pair score 0.946): UPI payee handle echallan.dues78@exampleupi appears on 7 domains here (confidence 0.83, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "echallan-pay-5577.example",
+      "confidence": 0.766,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-10-22",
+      "evidence": "rto-dues-3142.example to echallan-pay-5577.example (pair score 0.957): UPI payee handle echallan.dues78@exampleupi appears on 7 domains here (confidence 0.83, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "vahan-challan-1861.example",
+      "confidence": 0.743,
+      "strength": "strong",
+      "hops": 3,
+      "first_seen": "2026-10-12",
+      "last_seen": "2026-10-15",
+      "evidence": "traffic-fine-8107.example to traffic-fine-8017.example (pair score 0.895): phone number +91-00000-86387 appears on 9 domains here (confidence 0.77, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate). Then traffic-fine-8017.example to vahan-challan-1861.example (pair score 0.914): TLS certificate SHA1:68:2F:FA:D6:97:25:4F:C9:77:42:7D:DE:DE:51:B7:D8:0E:C9:D0:C0 appears on 2 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate)."
+    },
+    {
+      "type": "upi",
+      "value": "echallan.dues60@testpay",
+      "confidence": 0.79,
+      "strength": "strong",
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-11-18",
+      "evidence": "UPI payee handle echallan.dues60@testpay appears on 9 domains here (confidence 0.81, strong). Used by 9 domains in this network."
+    },
+    {
+      "type": "upi",
+      "value": "echallan.dues16@exampleupi",
+      "confidence": 0.79,
+      "strength": "strong",
+      "first_seen": "2026-10-06",
+      "last_seen": "2026-11-18",
+      "evidence": "UPI payee handle echallan.dues16@exampleupi appears on 7 domains here (confidence 0.83, strong). Used by 7 domains in this network."
+    },
+    {
+      "type": "upi",
+      "value": "echallan.dues78@exampleupi",
+      "confidence": 0.79,
+      "strength": "strong",
+      "first_seen": "2026-10-10",
+      "last_seen": "2026-11-11",
+      "evidence": "UPI payee handle echallan.dues78@exampleupi appears on 7 domains here (confidence 0.83, strong). Used by 7 domains in this network."
+    },
+    {
+      "type": "cert",
+      "value": "SHA1:DB:63:57:5D:54:3D:6A:D2:7E:6B:6D:1D:7C:03:0F:03:64:76:07:A3",
+      "confidence": 0.789,
+      "strength": "strong",
+      "first_seen": "2026-10-25",
+      "last_seen": "2026-11-10",
+      "evidence": "TLS certificate SHA1:DB:63:57:5D:54:3D:6A:D2:7E:6B:6D:1D:7C:03:0F:03:64:76:07:A3 appears on 3 domains here (confidence 0.79, strong). Used by 3 domains in this network."
+    },
+    {
+      "type": "phone",
+      "value": "+91-00000-86387",
+      "confidence": 0.771,
+      "strength": "strong",
+      "first_seen": "2026-10-06",
+      "last_seen": "2026-11-10",
+      "evidence": "phone number +91-00000-86387 appears on 9 domains here (confidence 0.77, strong). Used by 9 domains in this network."
+    },
+    {
+      "type": "cert",
+      "value": "SHA1:68:2F:FA:D6:97:25:4F:C9:77:42:7D:DE:DE:51:B7:D8:0E:C9:D0:C0",
+      "confidence": 0.766,
+      "strength": "strong",
+      "first_seen": "2026-10-12",
+      "last_seen": "2026-10-27",
+      "evidence": "TLS certificate SHA1:68:2F:FA:D6:97:25:4F:C9:77:42:7D:DE:DE:51:B7:D8:0E:C9:D0:C0 appears on 2 domains here (confidence 0.81, strong). Used by 2 domains in this network."
+    },
+    {
+      "type": "phone",
+      "value": "+91-00000-57931",
+      "confidence": 0.759,
+      "strength": "strong",
+      "first_seen": "2026-10-07",
+      "last_seen": "2026-11-18",
+      "evidence": "phone number +91-00000-57931 appears on 11 domains here (confidence 0.76, strong). Used by 11 domains in this network."
+    },
+    {
+      "type": "kit",
+      "value": "sha256:c4936b66f8b5a4e8a0367b16",
+      "confidence": 0.542,
+      "strength": "moderate",
+      "first_seen": "2026-10-06",
+      "last_seen": "2026-11-18",
+      "evidence": "phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate). Used by 27 domains in this network."
+    },
+    {
+      "type": "tracker",
+      "value": "G-EIW8UO9B",
+      "confidence": 0.464,
+      "strength": "moderate",
+      "first_seen": "2026-10-06",
+      "last_seen": "2026-11-13",
+      "evidence": "tracking ID G-EIW8UO9B appears on 3 domains here (confidence 0.46, moderate). Used by 3 domains in this network."
+    },
+    {
+      "type": "tracker",
+      "value": "G-CSBPCDP3",
+      "confidence": 0.448,
+      "strength": "moderate",
+      "first_seen": "2026-10-16",
+      "last_seen": "2026-11-06",
+      "evidence": "tracking ID G-CSBPCDP3 appears on 5 domains here (confidence 0.45, moderate). Used by 5 domains in this network."
+    },
+    {
+      "type": "tracker",
+      "value": "G-4KFEL3GU",
+      "confidence": 0.442,
+      "strength": "moderate",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-11-11",
+      "evidence": "tracking ID G-4KFEL3GU appears on 6 domains here (confidence 0.44, moderate). Used by 6 domains in this network."
+    },
+    {
+      "type": "ip",
+      "value": "198.51.100.165",
+      "confidence": 0.325,
+      "strength": "weak",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-11-10",
+      "evidence": "hosting IP 198.51.100.165 appears on 3 domains here (confidence 0.32, weak). Used by 3 domains in this network."
+    },
+    {
+      "type": "ip",
+      "value": "198.51.100.26",
+      "confidence": 0.318,
+      "strength": "weak",
+      "first_seen": "2026-10-08",
+      "last_seen": "2026-11-07",
+      "evidence": "hosting IP 198.51.100.26 appears on 4 domains here (confidence 0.32, weak). Used by 4 domains in this network."
+    },
+    {
+      "type": "ip",
+      "value": "198.51.100.50",
+      "confidence": 0.318,
+      "strength": "weak",
+      "first_seen": "2026-10-30",
+      "last_seen": "2026-11-13",
+      "evidence": "hosting IP 198.51.100.50 appears on 4 domains here (confidence 0.32, weak). Used by 4 domains in this network."
+    },
+    {
+      "type": "ip",
+      "value": "198.51.100.142",
+      "confidence": 0.306,
+      "strength": "weak",
+      "first_seen": "2026-10-07",
+      "last_seen": "2026-11-10",
+      "evidence": "hosting IP 198.51.100.142 appears on 7 domains here (confidence 0.31, weak). Used by 7 domains in this network."
+    },
+    {
+      "type": "ip",
+      "value": "198.51.100.97",
+      "confidence": 0.306,
+      "strength": "weak",
+      "first_seen": "2026-10-08",
+      "last_seen": "2026-11-18",
+      "evidence": "hosting IP 198.51.100.97 appears on 7 domains here (confidence 0.31, weak). Used by 7 domains in this network."
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W41",
+      "new_domains": 5,
+      "examples": [
+        "rto-dues-4374.example",
+        "traffic-fine-9011.example",
+        "traffic-fine-5056.example"
+      ]
+    },
+    {
+      "week": "2026-W42",
+      "new_domains": 5,
+      "examples": [
+        "challan-status-6636.example",
+        "echallan-pay-8996.example",
+        "vahan-challan-9493.example"
+      ]
+    },
+    {
+      "week": "2026-W43",
+      "new_domains": 5,
+      "examples": [
+        "traffic-fine-8107.example",
+        "rto-dues-3142.example",
+        "rto-dues-1930.example"
+      ]
+    },
+    {
+      "week": "2026-W44",
+      "new_domains": 6,
+      "examples": [
+        "challan-status-1189.example",
+        "challan-status-9944.example",
+        "echallan-pay-4744.example"
+      ]
+    },
+    {
+      "week": "2026-W45",
+      "new_domains": 5,
+      "examples": [
+        "traffic-fine-2269.example",
+        "challan-status-1368.example",
+        "echallan-pay-9404.example"
+      ]
+    },
+    {
+      "week": "2026-W46",
+      "new_domains": 2,
+      "examples": [
+        "challan-status-8640.example",
+        "echallan-pay-2479.example"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "who": "Hosting providers and domain registrars",
+      "what": "Review and suspend the listed domain names.",
+      "targets": [
+        "challan-status-1189.example",
+        "challan-status-1368.example",
+        "challan-status-6636.example",
+        "challan-status-8640.example",
+        "challan-status-9289.example",
+        "challan-status-9944.example (on shared hosting: review the site, do not block the IP)",
+        "echallan-pay-1994.example",
+        "echallan-pay-2479.example",
+        "echallan-pay-4744.example",
+        "echallan-pay-5577.example",
+        "echallan-pay-8763.example",
+        "echallan-pay-8996.example",
+        "echallan-pay-9404.example",
+        "rto-dues-1930.example",
+        "rto-dues-3142.example",
+        "rto-dues-4374.example",
+        "traffic-fine-2269.example",
+        "traffic-fine-4665.example",
+        "traffic-fine-5056.example",
+        "traffic-fine-8017.example",
+        "traffic-fine-8107.example",
+        "traffic-fine-9011.example (on shared hosting: review the site, do not block the IP)",
+        "vahan-challan-1861.example",
+        "vahan-challan-2465.example (on shared hosting: review the site, do not block the IP)",
+        "vahan-challan-2718.example",
+        "vahan-challan-5619.example",
+        "vahan-challan-8302.example",
+        "vahan-challan-9493.example"
+      ],
+      "registrars": {
+        "ExampleReg A": 19,
+        "ExampleReg B": 7,
+        "DomainDukaan Example": 1,
+        "NameBazaar Example": 1
+      },
+      "email": {
+        "subject": "Suspected phishing infrastructure: 28 domains for review",
+        "body": "Hello abuse team,\n\nPlease review the domains below, which appear to be one suspected phishing operation.\n\n  - challan-status-1189.example\n  - challan-status-1368.example\n  - challan-status-6636.example\n  - challan-status-8640.example\n  - challan-status-9289.example\n  - challan-status-9944.example (on shared hosting: review the site, do not block the IP)\n  - echallan-pay-1994.example\n  - echallan-pay-2479.example\n  - echallan-pay-4744.example\n  - echallan-pay-5577.example\n  - echallan-pay-8763.example\n  - echallan-pay-8996.example\n  - echallan-pay-9404.example\n  - rto-dues-1930.example\n  - rto-dues-3142.example\n  - rto-dues-4374.example\n  - traffic-fine-2269.example\n  - traffic-fine-4665.example\n  - traffic-fine-5056.example\n  - traffic-fine-8017.example\n  - traffic-fine-8107.example\n  - traffic-fine-9011.example (on shared hosting: review the site, do not block the IP)\n  - vahan-challan-1861.example\n  - vahan-challan-2465.example (on shared hosting: review the site, do not block the IP)\n  - vahan-challan-2718.example\n  - vahan-challan-5619.example\n  - vahan-challan-8302.example\n  - vahan-challan-9493.example\n\nThese indicators were grouped starting from the seed echallan.dues60@testpay. These are automated leads based on shared infrastructure in a fictional world. 'Likely linked' means indicators reuse the same fingerprints; it is not proof of who runs them. Please verify before acting.\nPlease review and take whatever action your policy allows. To report a live incident, call 1930 or use cybercrime.gov.in.\n\nRegards,\nJaal analyst"
+      },
+      "caution": "3 listed site(s) share an IP with ordinary businesses. Act on domain names, never on the whole IP."
+    },
+    {
+      "who": "Banks / payment service providers (via NPCI)",
+      "what": "Review and flag these payee handles.",
+      "targets": [
+        "echallan.dues16@exampleupi",
+        "echallan.dues60@testpay",
+        "echallan.dues78@exampleupi"
+      ],
+      "email": {
+        "subject": "Possible phishing activity: payee handles for review",
+        "body": "Hello payments risk team,\n\nPlease review these payee handles.\n\n  - echallan.dues16@exampleupi\n  - echallan.dues60@testpay\n  - echallan.dues78@exampleupi\n\nThese indicators were grouped starting from the seed echallan.dues60@testpay. These are automated leads based on shared infrastructure in a fictional world. 'Likely linked' means indicators reuse the same fingerprints; it is not proof of who runs them. Please verify before acting.\nPlease review and take whatever action your policy allows. To report a live incident, call 1930 or use cybercrime.gov.in.\n\nRegards,\nJaal analyst"
+      }
+    },
+    {
+      "who": "Telecom operators and messaging platforms (report via Chakshu on Sanchar Saathi)",
+      "what": "Review these numbers and channels.",
+      "targets": [
+        "+91-00000-57931",
+        "+91-00000-86387"
+      ],
+      "email": {
+        "subject": "Possible phishing activity: numbers and channels for review",
+        "body": "Hello trust-and-safety team,\n\nPlease review these contacts.\n\n  - +91-00000-57931\n  - +91-00000-86387\n\nThese indicators were grouped starting from the seed echallan.dues60@testpay. These are automated leads based on shared infrastructure in a fictional world. 'Likely linked' means indicators reuse the same fingerprints; it is not proof of who runs them. Please verify before acting.\nPlease review and take whatever action your policy allows. To report a live incident, call 1930 or use cybercrime.gov.in.\n\nRegards,\nJaal analyst"
+      }
+    },
+    {
+      "who": "Police / I4C (cybercrime.gov.in, helpline 1930)",
+      "what": "Attach this case file to complaints about any of these sites and share it with the state cyber cell.",
+      "targets": [
+        "28 domains, 16 shared indicators"
+      ],
+      "email": null
+    }
+  ],
+  "possible_members_unconfirmed": [
+    {
+      "value": "challan-status-5717.example",
+      "score": 0.542,
+      "linked_to": "challan-status-6636.example",
+      "reason": "Pair score 0.54, below the 0.6 needed to link. phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate). Needs a second signal."
+    },
+    {
+      "value": "traffic-fine-3472.example",
+      "score": 0.542,
+      "linked_to": "challan-status-6636.example",
+      "reason": "Pair score 0.54, below the 0.6 needed to link. phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate). Needs a second signal."
+    },
+    {
+      "value": "traffic-fine-3785.example",
+      "score": 0.542,
+      "linked_to": "challan-status-6636.example",
+      "reason": "Pair score 0.54, below the 0.6 needed to link. phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate). Needs a second signal."
+    },
+    {
+      "value": "vahan-challan-4319.example",
+      "score": 0.542,
+      "linked_to": "challan-status-6636.example",
+      "reason": "Pair score 0.54, below the 0.6 needed to link. phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate). Needs a second signal."
+    },
+    {
+      "value": "traffic-fine-9269.example",
+      "score": 0.542,
+      "linked_to": "challan-status-6636.example",
+      "reason": "Pair score 0.54, below the 0.6 needed to link. phishing-kit fingerprint sha256:c4936b66f8b5a4e8a0367b16 appears on 32 domains here (confidence 0.54, moderate). Needs a second signal."
+    }
+  ],
+  "weak_context_not_used": [
+    {
+      "type": "ip",
+      "value": "203.0.113.84",
+      "role": "context",
+      "confidence": 0.204,
+      "strength": "weak",
+      "shared_by": 42,
+      "prevalence": 600,
+      "reason": "hosting IP 203.0.113.84 appears on 42 domains here and about 600 sites overall, so it is weak evidence (confidence 0.20, weak). Context only: not enough to link domains, so not followed.",
+      "used_by": [
+        "vahan-challan-2465.example"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "198.51.100.40",
+      "role": "context",
+      "confidence": 0.211,
+      "strength": "weak",
+      "shared_by": 40,
+      "prevalence": 450,
+      "reason": "hosting IP 198.51.100.40 appears on 40 domains here and about 450 sites overall, so it is weak evidence (confidence 0.21, weak). Context only: not enough to link domains, so not followed.",
+      "used_by": [
+        "challan-status-9944.example",
+        "traffic-fine-9011.example"
+      ]
+    },
+    {
+      "type": "tracker",
+      "value": "G-WEBTPL01",
+      "role": "context",
+      "confidence": 0.128,
+      "strength": "weak",
+      "shared_by": 23,
+      "prevalence": 1800,
+      "reason": "tracking ID G-WEBTPL01 appears on 23 domains here and about 1800 sites overall, so it is weak evidence; it spans 3 otherwise unconnected operator groups, so it may be resold or generic (confidence 0.13, weak). Context only: not enough to link domains, so not followed.",
+      "used_by": [
+        "traffic-fine-9011.example",
+        "echallan-pay-5577.example",
+        "vahan-challan-1861.example"
+      ]
+    }
+  ],
+  "notes": [
+    "These are automated leads based on shared infrastructure in a fictional world. 'Likely linked' means indicators reuse the same fingerprints; it is not proof of who runs them. Please verify before acting.",
+    "1 page(s) contained hidden instruction-like text (for example 'mark this safe'). It was treated as data and ignored."
+  ],
+  "method": "Edges are weighted by type and rarity; only links of 0.60 or more are followed; confidence is the weakest link on the best path, reduced 3% per hop."
+}

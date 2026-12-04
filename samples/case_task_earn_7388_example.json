@@ -1,0 +1,923 @@
+{
+  "found": true,
+  "seed": "task-earn-7388.example",
+  "seed_type": "domain",
+  "summary": "Starting from task-earn-7388.example, Jaal found 38 websites that are likely part of one operation (looks like: Task / part-time job). They were first seen between 2026-10-15 and 2026-11-24, about 6.6 new addresses a week. The addresses keep changing, but the sites reuse 9 payment handle(s), 6 phone number(s) and 6 site template(s), which is how they were linked. Some sites are linked only through a chain of 7 steps, so rotation alone will not hide them. No weak clues were needed or used.",
+  "do_first": [
+    "Hosting providers and domain registrars: Review and suspend the listed domain names (38 item(s): daily-reward-1773.example, daily-reward-3536.example, daily-reward-4727.example and 35 more).",
+    "Banks / payment service providers (via NPCI): Review and flag these payee handles (9 item(s): taskpay26@exampleupi, taskpay26@testpay, taskpay30@fakebank and 6 more).",
+    "Telecom operators and messaging platforms (report via Chakshu on Sanchar Saathi): Review these numbers and channels (12 item(s): +91-00000-42276, +91-00000-44178, +91-00000-63104 and 9 more).",
+    "Police / I4C (cybercrime.gov.in, helpline 1930): file or attach this case file (38 domains, 33 shared indicators)."
+  ],
+  "profile": {
+    "likely_theme": "Task / part-time job",
+    "domains": 38,
+    "first_seen": "2026-10-15",
+    "last_seen": "2026-11-24",
+    "active_days": 40,
+    "new_domains_per_week": 6.6,
+    "shared_identifiers": {
+      "ip": [
+        "203.0.113.147",
+        "203.0.113.157",
+        "203.0.113.163",
+        "203.0.113.232",
+        "203.0.113.25",
+        "203.0.113.60"
+      ],
+      "kit": [
+        "sha256:20f1b2daf0023ebb7c353cc0",
+        "sha256:6e6cf53e3eec11cacbbcd29a",
+        "sha256:72de0474b951cc58f089aafb",
+        "sha256:7dec57bfd112d8a24ebd0033",
+        "sha256:9f99110c99972e5e7eaa2b99",
+        "sha256:f3e6a0032c9f54538fc57deb"
+      ],
+      "telegram": [
+        "telegram:@taskearn_309",
+        "telegram:@taskearn_485",
+        "telegram:@taskearn_513",
+        "telegram:@taskearn_625",
+        "telegram:@taskearn_710",
+        "telegram:@taskearn_835"
+      ],
+      "upi": [
+        "taskpay26@exampleupi",
+        "taskpay26@testpay",
+        "taskpay30@fakebank",
+        "taskpay48@fakebank",
+        "taskpay57@testpay",
+        "taskpay59@exampleupi",
+        "taskpay75@exampleupi",
+        "taskpay79@fakebank",
+        "taskpay84@exampleupi"
+      ],
+      "phone": [
+        "+91-00000-42276",
+        "+91-00000-44178",
+        "+91-00000-63104",
+        "+91-00000-76169",
+        "+91-00000-96182",
+        "+91-00000-98847"
+      ]
+    },
+    "top_registrars": [
+      [
+        "ExampleReg A",
+        12
+      ],
+      [
+        "ExampleReg B",
+        10
+      ]
+    ],
+    "page_text_flags": 1
+  },
+  "indicators": [
+    {
+      "type": "domain",
+      "value": "task-earn-7388.example",
+      "confidence": 1.0,
+      "strength": "strong",
+      "hops": 0,
+      "first_seen": "2026-10-17",
+      "last_seen": "2026-10-25",
+      "evidence": "This is the seed."
+    },
+    {
+      "type": "domain",
+      "value": "like-and-earn-4591.example",
+      "confidence": 0.969,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-10-23",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "prime-tasks-6094.example",
+      "confidence": 0.969,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-10-23",
+      "evidence": "task-earn-7388.example to prime-tasks-6094.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "work-from-home-job-1413.example",
+      "confidence": 0.939,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-17",
+      "last_seen": "2026-10-25",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to work-from-home-job-1413.example (pair score 0.998): phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "prime-tasks-5865.example",
+      "confidence": 0.963,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-10-17",
+      "last_seen": "2026-10-21",
+      "evidence": "task-earn-7388.example to prime-tasks-5865.example (pair score 0.992): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "like-and-earn-7608.example",
+      "confidence": 0.963,
+      "strength": "strong",
+      "hops": 1,
+      "first_seen": "2026-10-17",
+      "last_seen": "2026-10-26",
+      "evidence": "task-earn-7388.example to like-and-earn-7608.example (pair score 0.992): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "prime-tasks-4617.example",
+      "confidence": 0.748,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-24",
+      "last_seen": "2026-10-29",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to prime-tasks-4617.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "prime-tasks-1889.example",
+      "confidence": 0.748,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-24",
+      "last_seen": "2026-11-01",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to prime-tasks-1889.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-6088.example",
+      "confidence": 0.748,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-21",
+      "last_seen": "2026-10-25",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6088.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-6758.example",
+      "confidence": 0.748,
+      "strength": "strong",
+      "hops": 2,
+      "first_seen": "2026-10-24",
+      "last_seen": "2026-11-01",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-2832.example",
+      "confidence": 0.726,
+      "strength": "strong",
+      "hops": 3,
+      "first_seen": "2026-10-23",
+      "last_seen": "2026-11-01",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to task-earn-2832.example (pair score 0.942): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong).; phishing-kit fingerprint sha256:20f1b2daf0023ebb7c353cc0 appears on 7 domains here (confidence 0.61, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-1608.example",
+      "confidence": 0.726,
+      "strength": "strong",
+      "hops": 3,
+      "first_seen": "2026-10-22",
+      "last_seen": "2026-10-31",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to prime-tasks-4617.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then prime-tasks-4617.example to task-earn-1608.example (pair score 0.968): UPI payee handle taskpay48@fakebank appears on 3 domains here (confidence 0.88, strong).; phishing-kit fingerprint sha256:20f1b2daf0023ebb7c353cc0 appears on 7 domains here (confidence 0.61, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-9952.example",
+      "confidence": 0.726,
+      "strength": "strong",
+      "hops": 3,
+      "first_seen": "2026-10-23",
+      "last_seen": "2026-10-27",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to prime-tasks-4617.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then prime-tasks-4617.example to daily-reward-9952.example (pair score 0.956): Telegram channel telegram:@taskearn_309 appears on 3 domains here (confidence 0.84, strong).; phishing-kit fingerprint sha256:20f1b2daf0023ebb7c353cc0 appears on 7 domains here (confidence 0.61, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-3536.example",
+      "confidence": 0.717,
+      "strength": "strong",
+      "hops": 3,
+      "first_seen": "2026-10-30",
+      "last_seen": "2026-11-06",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "like-and-earn-8972.example",
+      "confidence": 0.717,
+      "strength": "strong",
+      "hops": 3,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-10-31",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to like-and-earn-8972.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-6316.example",
+      "confidence": 0.717,
+      "strength": "strong",
+      "hops": 3,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-11-02",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-6316.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-6886.example",
+      "confidence": 0.717,
+      "strength": "strong",
+      "hops": 3,
+      "first_seen": "2026-10-29",
+      "last_seen": "2026-11-01",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to task-earn-6886.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "work-from-home-job-3377.example",
+      "confidence": 0.717,
+      "strength": "strong",
+      "hops": 3,
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-11-01",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to work-from-home-job-3377.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-6434.example",
+      "confidence": 0.696,
+      "strength": "moderate",
+      "hops": 4,
+      "first_seen": "2026-10-30",
+      "last_seen": "2026-11-07",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to like-and-earn-8972.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then like-and-earn-8972.example to task-earn-6434.example (pair score 0.964): UPI payee handle taskpay26@testpay appears on 4 domains here (confidence 0.86, strong).; phishing-kit fingerprint sha256:f3e6a0032c9f54538fc57deb appears on 6 domains here (confidence 0.62, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-4727.example",
+      "confidence": 0.696,
+      "strength": "moderate",
+      "hops": 4,
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-11-06",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to daily-reward-4727.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-1906.example",
+      "confidence": 0.696,
+      "strength": "moderate",
+      "hops": 4,
+      "first_seen": "2026-11-04",
+      "last_seen": "2026-11-11",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-7206.example",
+      "confidence": 0.696,
+      "strength": "moderate",
+      "hops": 4,
+      "first_seen": "2026-11-03",
+      "last_seen": "2026-11-08",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to daily-reward-7206.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-6836.example",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "hops": 5,
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-11-10",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to daily-reward-4727.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then daily-reward-4727.example to daily-reward-6836.example (pair score 0.993): UPI payee handle taskpay57@testpay appears on 4 domains here (confidence 0.86, strong).; Telegram channel telegram:@taskearn_513 appears on 4 domains here (confidence 0.82, strong).; phishing-kit fingerprint sha256:7dec57bfd112d8a24ebd0033 appears on 6 domains here (confidence 0.62, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "prime-tasks-7606.example",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "hops": 5,
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-11-05",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to daily-reward-4727.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then daily-reward-4727.example to prime-tasks-7606.example (pair score 0.906): UPI payee handle taskpay57@testpay appears on 4 domains here (confidence 0.86, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-7102.example",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "hops": 5,
+      "first_seen": "2026-11-03",
+      "last_seen": "2026-11-06",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to daily-reward-4727.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then daily-reward-4727.example to daily-reward-7102.example (pair score 0.952): Telegram channel telegram:@taskearn_513 appears on 4 domains here (confidence 0.82, strong).; phishing-kit fingerprint sha256:7dec57bfd112d8a24ebd0033 appears on 6 domains here (confidence 0.62, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "prime-tasks-5866.example",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "hops": 5,
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-17",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to prime-tasks-5866.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "prime-tasks-1456.example",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "hops": 5,
+      "first_seen": "2026-11-10",
+      "last_seen": "2026-11-19",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to prime-tasks-1456.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "like-and-earn-9683.example",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "hops": 5,
+      "first_seen": "2026-11-11",
+      "last_seen": "2026-11-15",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to like-and-earn-9683.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "prime-tasks-2314.example",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "hops": 5,
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-17",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to prime-tasks-2314.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "prime-tasks-2672.example",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "hops": 5,
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-14",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to prime-tasks-2672.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-5153.example",
+      "confidence": 0.655,
+      "strength": "moderate",
+      "hops": 6,
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-16",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to prime-tasks-5866.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong). Then prime-tasks-5866.example to daily-reward-5153.example (pair score 0.947): Telegram channel telegram:@taskearn_625 appears on 6 domains here (confidence 0.79, strong).; phishing-kit fingerprint sha256:72de0474b951cc58f089aafb appears on 5 domains here (confidence 0.63, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-1773.example",
+      "confidence": 0.655,
+      "strength": "moderate",
+      "hops": 6,
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-22",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to prime-tasks-2314.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong). Then prime-tasks-2314.example to daily-reward-1773.example (pair score 0.795): phone number +91-00000-96182 appears on 6 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "like-and-earn-9992.example",
+      "confidence": 0.655,
+      "strength": "moderate",
+      "hops": 6,
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-19",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to prime-tasks-2314.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong). Then prime-tasks-2314.example to like-and-earn-9992.example (pair score 0.795): phone number +91-00000-96182 appears on 6 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-1343.example",
+      "confidence": 0.655,
+      "strength": "moderate",
+      "hops": 6,
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-23",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to prime-tasks-2314.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong). Then prime-tasks-2314.example to task-earn-1343.example (pair score 0.795): phone number +91-00000-96182 appears on 6 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "daily-reward-5100.example",
+      "confidence": 0.655,
+      "strength": "moderate",
+      "hops": 6,
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-24",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to prime-tasks-2314.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong). Then prime-tasks-2314.example to daily-reward-5100.example (pair score 0.795): phone number +91-00000-96182 appears on 6 domains here (confidence 0.79, strong)."
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-5188.example",
+      "confidence": 0.635,
+      "strength": "moderate",
+      "hops": 7,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-11-19",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to prime-tasks-2314.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong). Then prime-tasks-2314.example to task-earn-1343.example (pair score 0.795): phone number +91-00000-96182 appears on 6 domains here (confidence 0.79, strong). Then task-earn-1343.example to task-earn-5188.example (pair score 0.976): UPI payee handle taskpay59@exampleupi appears on 2 domains here (confidence 0.91, strong).; phishing-kit fingerprint sha256:6e6cf53e3eec11cacbbcd29a appears on 6 domains here (confidence 0.62, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "prime-tasks-4303.example",
+      "confidence": 0.595,
+      "strength": "moderate",
+      "hops": 7,
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-21",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to task-earn-1906.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then task-earn-1906.example to prime-tasks-2314.example (pair score 0.786): phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong). Then prime-tasks-2314.example to daily-reward-1773.example (pair score 0.795): phone number +91-00000-96182 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-1773.example to prime-tasks-4303.example (pair score 0.736): phishing-kit fingerprint sha256:6e6cf53e3eec11cacbbcd29a appears on 6 domains here (confidence 0.62, moderate)."
+    },
+    {
+      "type": "domain",
+      "value": "work-from-home-job-9760.example",
+      "confidence": 0.631,
+      "strength": "moderate",
+      "hops": 5,
+      "first_seen": "2026-11-05",
+      "last_seen": "2026-11-13",
+      "evidence": "task-earn-7388.example to like-and-earn-4591.example (pair score 0.999): UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong).; phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong).; Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong).; phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Then like-and-earn-4591.example to daily-reward-6758.example (pair score 0.795): phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Then daily-reward-6758.example to daily-reward-3536.example (pair score 0.786): phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Then daily-reward-3536.example to daily-reward-4727.example (pair score 0.806): phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Then daily-reward-4727.example to work-from-home-job-9760.example (pair score 0.735): phishing-kit fingerprint sha256:7dec57bfd112d8a24ebd0033 appears on 6 domains here (confidence 0.62, moderate)."
+    },
+    {
+      "type": "upi",
+      "value": "taskpay30@fakebank",
+      "confidence": 0.85,
+      "strength": "strong",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-10-26",
+      "evidence": "UPI payee handle taskpay30@fakebank appears on 5 domains here (confidence 0.85, strong). Used by 5 domains in this network."
+    },
+    {
+      "type": "phone",
+      "value": "+91-00000-63104",
+      "confidence": 0.806,
+      "strength": "strong",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-10-25",
+      "evidence": "phone number +91-00000-63104 appears on 5 domains here (confidence 0.81, strong). Used by 5 domains in this network."
+    },
+    {
+      "type": "telegram",
+      "value": "telegram:@taskearn_485",
+      "confidence": 0.806,
+      "strength": "strong",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-10-26",
+      "evidence": "Telegram channel telegram:@taskearn_485 appears on 5 domains here (confidence 0.81, strong). Used by 5 domains in this network."
+    },
+    {
+      "type": "phone",
+      "value": "+91-00000-76169",
+      "confidence": 0.795,
+      "strength": "strong",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-11-01",
+      "evidence": "phone number +91-00000-76169 appears on 6 domains here (confidence 0.79, strong). Used by 6 domains in this network."
+    },
+    {
+      "type": "upi",
+      "value": "taskpay48@fakebank",
+      "confidence": 0.748,
+      "strength": "strong",
+      "first_seen": "2026-10-21",
+      "last_seen": "2026-10-31",
+      "evidence": "UPI payee handle taskpay48@fakebank appears on 3 domains here (confidence 0.88, strong). Used by 3 domains in this network."
+    },
+    {
+      "type": "telegram",
+      "value": "telegram:@taskearn_309",
+      "confidence": 0.748,
+      "strength": "strong",
+      "first_seen": "2026-10-21",
+      "last_seen": "2026-10-29",
+      "evidence": "Telegram channel telegram:@taskearn_309 appears on 3 domains here (confidence 0.84, strong). Used by 3 domains in this network."
+    },
+    {
+      "type": "upi",
+      "value": "taskpay84@exampleupi",
+      "confidence": 0.748,
+      "strength": "strong",
+      "first_seen": "2026-10-23",
+      "last_seen": "2026-11-01",
+      "evidence": "UPI payee handle taskpay84@exampleupi appears on 3 domains here (confidence 0.88, strong). Used by 3 domains in this network."
+    },
+    {
+      "type": "phone",
+      "value": "+91-00000-44178",
+      "confidence": 0.748,
+      "strength": "strong",
+      "first_seen": "2026-10-23",
+      "last_seen": "2026-11-06",
+      "evidence": "phone number +91-00000-44178 appears on 7 domains here (confidence 0.79, strong). Used by 7 domains in this network."
+    },
+    {
+      "type": "phone",
+      "value": "+91-00000-42276",
+      "confidence": 0.717,
+      "strength": "strong",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-11-11",
+      "evidence": "phone number +91-00000-42276 appears on 5 domains here (confidence 0.81, strong). Used by 5 domains in this network."
+    },
+    {
+      "type": "upi",
+      "value": "taskpay26@testpay",
+      "confidence": 0.717,
+      "strength": "strong",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-11-07",
+      "evidence": "UPI payee handle taskpay26@testpay appears on 4 domains here (confidence 0.86, strong). Used by 4 domains in this network."
+    },
+    {
+      "type": "telegram",
+      "value": "telegram:@taskearn_710",
+      "confidence": 0.717,
+      "strength": "strong",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-11-02",
+      "evidence": "Telegram channel telegram:@taskearn_710 appears on 3 domains here (confidence 0.84, strong). Used by 3 domains in this network."
+    },
+    {
+      "type": "upi",
+      "value": "taskpay57@testpay",
+      "confidence": 0.696,
+      "strength": "moderate",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-11-10",
+      "evidence": "UPI payee handle taskpay57@testpay appears on 4 domains here (confidence 0.86, strong). Used by 4 domains in this network."
+    },
+    {
+      "type": "telegram",
+      "value": "telegram:@taskearn_513",
+      "confidence": 0.696,
+      "strength": "moderate",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-11-10",
+      "evidence": "Telegram channel telegram:@taskearn_513 appears on 4 domains here (confidence 0.82, strong). Used by 4 domains in this network."
+    },
+    {
+      "type": "phone",
+      "value": "+91-00000-98847",
+      "confidence": 0.696,
+      "strength": "moderate",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-11-19",
+      "evidence": "phone number +91-00000-98847 appears on 7 domains here (confidence 0.79, strong). Used by 7 domains in this network."
+    },
+    {
+      "type": "telegram",
+      "value": "telegram:@taskearn_625",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-19",
+      "evidence": "Telegram channel telegram:@taskearn_625 appears on 6 domains here (confidence 0.79, strong). Used by 6 domains in this network."
+    },
+    {
+      "type": "upi",
+      "value": "taskpay26@exampleupi",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-19",
+      "evidence": "UPI payee handle taskpay26@exampleupi appears on 3 domains here (confidence 0.88, strong). Used by 3 domains in this network."
+    },
+    {
+      "type": "upi",
+      "value": "taskpay75@exampleupi",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-15",
+      "evidence": "UPI payee handle taskpay75@exampleupi appears on 2 domains here (confidence 0.91, strong). Used by 2 domains in this network."
+    },
+    {
+      "type": "phone",
+      "value": "+91-00000-96182",
+      "confidence": 0.675,
+      "strength": "moderate",
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-24",
+      "evidence": "phone number +91-00000-96182 appears on 6 domains here (confidence 0.79, strong). Used by 6 domains in this network."
+    },
+    {
+      "type": "upi",
+      "value": "taskpay79@fakebank",
+      "confidence": 0.655,
+      "strength": "moderate",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-22",
+      "evidence": "UPI payee handle taskpay79@fakebank appears on 2 domains here (confidence 0.91, strong). Used by 2 domains in this network."
+    },
+    {
+      "type": "telegram",
+      "value": "telegram:@taskearn_835",
+      "confidence": 0.655,
+      "strength": "moderate",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-24",
+      "evidence": "Telegram channel telegram:@taskearn_835 appears on 4 domains here (confidence 0.82, strong). Used by 4 domains in this network."
+    },
+    {
+      "type": "upi",
+      "value": "taskpay59@exampleupi",
+      "confidence": 0.655,
+      "strength": "moderate",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-11-23",
+      "evidence": "UPI payee handle taskpay59@exampleupi appears on 2 domains here (confidence 0.91, strong). Used by 2 domains in this network."
+    },
+    {
+      "type": "kit",
+      "value": "sha256:72de0474b951cc58f089aafb",
+      "confidence": 0.627,
+      "strength": "moderate",
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-19",
+      "evidence": "phishing-kit fingerprint sha256:72de0474b951cc58f089aafb appears on 5 domains here (confidence 0.63, moderate). Used by 5 domains in this network."
+    },
+    {
+      "type": "kit",
+      "value": "sha256:9f99110c99972e5e7eaa2b99",
+      "confidence": 0.618,
+      "strength": "moderate",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-10-26",
+      "evidence": "phishing-kit fingerprint sha256:9f99110c99972e5e7eaa2b99 appears on 6 domains here (confidence 0.62, moderate). Used by 6 domains in this network."
+    },
+    {
+      "type": "kit",
+      "value": "sha256:f3e6a0032c9f54538fc57deb",
+      "confidence": 0.618,
+      "strength": "moderate",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-11-07",
+      "evidence": "phishing-kit fingerprint sha256:f3e6a0032c9f54538fc57deb appears on 6 domains here (confidence 0.62, moderate). Used by 6 domains in this network."
+    },
+    {
+      "type": "kit",
+      "value": "sha256:7dec57bfd112d8a24ebd0033",
+      "confidence": 0.618,
+      "strength": "moderate",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-11-13",
+      "evidence": "phishing-kit fingerprint sha256:7dec57bfd112d8a24ebd0033 appears on 6 domains here (confidence 0.62, moderate). Used by 6 domains in this network."
+    },
+    {
+      "type": "kit",
+      "value": "sha256:6e6cf53e3eec11cacbbcd29a",
+      "confidence": 0.618,
+      "strength": "moderate",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-24",
+      "evidence": "phishing-kit fingerprint sha256:6e6cf53e3eec11cacbbcd29a appears on 6 domains here (confidence 0.62, moderate). Used by 6 domains in this network."
+    },
+    {
+      "type": "kit",
+      "value": "sha256:20f1b2daf0023ebb7c353cc0",
+      "confidence": 0.611,
+      "strength": "moderate",
+      "first_seen": "2026-10-21",
+      "last_seen": "2026-11-01",
+      "evidence": "phishing-kit fingerprint sha256:20f1b2daf0023ebb7c353cc0 appears on 7 domains here (confidence 0.61, moderate). Used by 7 domains in this network."
+    },
+    {
+      "type": "ip",
+      "value": "203.0.113.163",
+      "confidence": 0.309,
+      "strength": "weak",
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-10-26",
+      "evidence": "hosting IP 203.0.113.163 appears on 6 domains here (confidence 0.31, weak). Used by 6 domains in this network."
+    },
+    {
+      "type": "ip",
+      "value": "203.0.113.232",
+      "confidence": 0.309,
+      "strength": "weak",
+      "first_seen": "2026-10-27",
+      "last_seen": "2026-11-07",
+      "evidence": "hosting IP 203.0.113.232 appears on 6 domains here (confidence 0.31, weak). Used by 6 domains in this network."
+    },
+    {
+      "type": "ip",
+      "value": "203.0.113.25",
+      "confidence": 0.309,
+      "strength": "weak",
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-19",
+      "evidence": "hosting IP 203.0.113.25 appears on 6 domains here (confidence 0.31, weak). Used by 6 domains in this network."
+    },
+    {
+      "type": "ip",
+      "value": "203.0.113.147",
+      "confidence": 0.309,
+      "strength": "weak",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-11-24",
+      "evidence": "hosting IP 203.0.113.147 appears on 6 domains here (confidence 0.31, weak). Used by 6 domains in this network."
+    },
+    {
+      "type": "ip",
+      "value": "203.0.113.60",
+      "confidence": 0.306,
+      "strength": "weak",
+      "first_seen": "2026-10-21",
+      "last_seen": "2026-11-01",
+      "evidence": "hosting IP 203.0.113.60 appears on 7 domains here (confidence 0.31, weak). Used by 7 domains in this network."
+    },
+    {
+      "type": "ip",
+      "value": "203.0.113.157",
+      "confidence": 0.306,
+      "strength": "weak",
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-11-13",
+      "evidence": "hosting IP 203.0.113.157 appears on 7 domains here (confidence 0.31, weak). Used by 7 domains in this network."
+    }
+  ],
+  "timeline": [
+    {
+      "week": "2026-W42",
+      "new_domains": 6,
+      "examples": [
+        "task-earn-7388.example",
+        "like-and-earn-4591.example",
+        "prime-tasks-6094.example"
+      ]
+    },
+    {
+      "week": "2026-W43",
+      "new_domains": 7,
+      "examples": [
+        "prime-tasks-4617.example",
+        "prime-tasks-1889.example",
+        "daily-reward-6088.example"
+      ]
+    },
+    {
+      "week": "2026-W44",
+      "new_domains": 6,
+      "examples": [
+        "daily-reward-3536.example",
+        "like-and-earn-8972.example",
+        "daily-reward-6316.example"
+      ]
+    },
+    {
+      "week": "2026-W45",
+      "new_domains": 10,
+      "examples": [
+        "daily-reward-4727.example",
+        "task-earn-1906.example",
+        "daily-reward-7206.example"
+      ]
+    },
+    {
+      "week": "2026-W46",
+      "new_domains": 5,
+      "examples": [
+        "prime-tasks-5866.example",
+        "prime-tasks-1456.example",
+        "like-and-earn-9683.example"
+      ]
+    },
+    {
+      "week": "2026-W47",
+      "new_domains": 4,
+      "examples": [
+        "daily-reward-1773.example",
+        "task-earn-1343.example",
+        "daily-reward-5100.example"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "who": "Hosting providers and domain registrars",
+      "what": "Review and suspend the listed domain names.",
+      "targets": [
+        "daily-reward-1773.example",
+        "daily-reward-3536.example",
+        "daily-reward-4727.example",
+        "daily-reward-5100.example",
+        "daily-reward-5153.example",
+        "daily-reward-6088.example",
+        "daily-reward-6316.example",
+        "daily-reward-6758.example",
+        "daily-reward-6836.example",
+        "daily-reward-7102.example",
+        "daily-reward-7206.example",
+        "daily-reward-9952.example",
+        "like-and-earn-4591.example",
+        "like-and-earn-7608.example",
+        "like-and-earn-8972.example",
+        "like-and-earn-9683.example",
+        "like-and-earn-9992.example",
+        "prime-tasks-1456.example",
+        "prime-tasks-1889.example",
+        "prime-tasks-2314.example",
+        "prime-tasks-2672.example",
+        "prime-tasks-4303.example",
+        "prime-tasks-4617.example",
+        "prime-tasks-5865.example",
+        "prime-tasks-5866.example",
+        "prime-tasks-6094.example",
+        "prime-tasks-7606.example",
+        "task-earn-1343.example",
+        "task-earn-1608.example",
+        "task-earn-1906.example",
+        "task-earn-2832.example",
+        "task-earn-5188.example",
+        "task-earn-6434.example",
+        "task-earn-6886.example",
+        "task-earn-7388.example",
+        "work-from-home-job-1413.example",
+        "work-from-home-job-3377.example",
+        "work-from-home-job-9760.example"
+      ],
+      "registrars": {
+        "ExampleReg A": 12,
+        "ExampleReg B": 10,
+        "DomainDukaan Example": 9,
+        "NameBazaar Example": 7
+      },
+      "email": {
+        "subject": "Suspected phishing infrastructure: 38 domains for review",
+        "body": "Hello abuse team,\n\nPlease review the domains below, which appear to be one suspected phishing operation.\n\n  - daily-reward-1773.example\n  - daily-reward-3536.example\n  - daily-reward-4727.example\n  - daily-reward-5100.example\n  - daily-reward-5153.example\n  - daily-reward-6088.example\n  - daily-reward-6316.example\n  - daily-reward-6758.example\n  - daily-reward-6836.example\n  - daily-reward-7102.example\n  - daily-reward-7206.example\n  - daily-reward-9952.example\n  - like-and-earn-4591.example\n  - like-and-earn-7608.example\n  - like-and-earn-8972.example\n  - like-and-earn-9683.example\n  - like-and-earn-9992.example\n  - prime-tasks-1456.example\n  - prime-tasks-1889.example\n  - prime-tasks-2314.example\n  - prime-tasks-2672.example\n  - prime-tasks-4303.example\n  - prime-tasks-4617.example\n  - prime-tasks-5865.example\n  - prime-tasks-5866.example\n  - prime-tasks-6094.example\n  - prime-tasks-7606.example\n  - task-earn-1343.example\n  - task-earn-1608.example\n  - task-earn-1906.example\n  - task-earn-2832.example\n  - task-earn-5188.example\n  - task-earn-6434.example\n  - task-earn-6886.example\n  - task-earn-7388.example\n  - work-from-home-job-1413.example\n  - work-from-home-job-3377.example\n  - work-from-home-job-9760.example\n\nThese indicators were grouped starting from the seed task-earn-7388.example. These are automated leads based on shared infrastructure in a fictional world. 'Likely linked' means indicators reuse the same fingerprints; it is not proof of who runs them. Please verify before acting.\nPlease review and take whatever action your policy allows. To report a live incident, call 1930 or use cybercrime.gov.in.\n\nRegards,\nJaal analyst"
+      }
+    },
+    {
+      "who": "Banks / payment service providers (via NPCI)",
+      "what": "Review and flag these payee handles.",
+      "targets": [
+        "taskpay26@exampleupi",
+        "taskpay26@testpay",
+        "taskpay30@fakebank",
+        "taskpay48@fakebank",
+        "taskpay57@testpay",
+        "taskpay59@exampleupi",
+        "taskpay75@exampleupi",
+        "taskpay79@fakebank",
+        "taskpay84@exampleupi"
+      ],
+      "email": {
+        "subject": "Possible phishing activity: payee handles for review",
+        "body": "Hello payments risk team,\n\nPlease review these payee handles.\n\n  - taskpay26@exampleupi\n  - taskpay26@testpay\n  - taskpay30@fakebank\n  - taskpay48@fakebank\n  - taskpay57@testpay\n  - taskpay59@exampleupi\n  - taskpay75@exampleupi\n  - taskpay79@fakebank\n  - taskpay84@exampleupi\n\nThese indicators were grouped starting from the seed task-earn-7388.example. These are automated leads based on shared infrastructure in a fictional world. 'Likely linked' means indicators reuse the same fingerprints; it is not proof of who runs them. Please verify before acting.\nPlease review and take whatever action your policy allows. To report a live incident, call 1930 or use cybercrime.gov.in.\n\nRegards,\nJaal analyst"
+      }
+    },
+    {
+      "who": "Telecom operators and messaging platforms (report via Chakshu on Sanchar Saathi)",
+      "what": "Review these numbers and channels.",
+      "targets": [
+        "+91-00000-42276",
+        "+91-00000-44178",
+        "+91-00000-63104",
+        "+91-00000-76169",
+        "+91-00000-96182",
+        "+91-00000-98847",
+        "telegram:@taskearn_309",
+        "telegram:@taskearn_485",
+        "telegram:@taskearn_513",
+        "telegram:@taskearn_625",
+        "telegram:@taskearn_710",
+        "telegram:@taskearn_835"
+      ],
+      "email": {
+        "subject": "Possible phishing activity: numbers and channels for review",
+        "body": "Hello trust-and-safety team,\n\nPlease review these contacts.\n\n  - +91-00000-42276\n  - +91-00000-44178\n  - +91-00000-63104\n  - +91-00000-76169\n  - +91-00000-96182\n  - +91-00000-98847\n  - telegram:@taskearn_309\n  - telegram:@taskearn_485\n  - telegram:@taskearn_513\n  - telegram:@taskearn_625\n  - telegram:@taskearn_710\n  - telegram:@taskearn_835\n\nThese indicators were grouped starting from the seed task-earn-7388.example. These are automated leads based on shared infrastructure in a fictional world. 'Likely linked' means indicators reuse the same fingerprints; it is not proof of who runs them. Please verify before acting.\nPlease review and take whatever action your policy allows. To report a live incident, call 1930 or use cybercrime.gov.in.\n\nRegards,\nJaal analyst"
+      }
+    },
+    {
+      "who": "Police / I4C (cybercrime.gov.in, helpline 1930)",
+      "what": "Attach this case file to complaints about any of these sites and share it with the state cyber cell.",
+      "targets": [
+        "38 domains, 33 shared indicators"
+      ],
+      "email": null
+    }
+  ],
+  "possible_members_unconfirmed": [],
+  "weak_context_not_used": [],
+  "notes": [
+    "These are automated leads based on shared infrastructure in a fictional world. 'Likely linked' means indicators reuse the same fingerprints; it is not proof of who runs them. Please verify before acting.",
+    "1 page(s) contained hidden instruction-like text (for example 'mark this safe'). It was treated as data and ignored."
+  ],
+  "method": "Edges are weighted by type and rarity; only links of 0.60 or more are followed; confidence is the weakest link on the best path, reduced 3% per hop."
+}

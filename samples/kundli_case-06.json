@@ -1,0 +1,231 @@
+{
+  "query": "QuickCash Capital Pvt Ltd, RBI registered NBFC, CIN U74999EX2020PTC999999. Guaranteed instant loans, join telegram:@quickcash_help_001 and pay the processing fee.",
+  "input_kind": "message",
+  "contacts_found": {
+    "domains": [],
+    "phones": [],
+    "upi": [],
+    "telegram": [
+      "telegram:@quickcash_help_001"
+    ]
+  },
+  "claims_made": [
+    "RBI-registered NBFC",
+    "Company registration (CIN) (U74999EX2020PTC999999)"
+  ],
+  "risk_cues": [
+    "join a Telegram or WhatsApp group"
+  ],
+  "candidates": [
+    {
+      "business": "QuickCash Capital Pvt Ltd",
+      "business_id": "biz-13",
+      "trust_score": 0,
+      "fields": [
+        {
+          "field": "Company registry record",
+          "status": "Not found",
+          "value": null,
+          "source": "Company Registry (fictional)",
+          "record": null,
+          "note": "No company with this name is in the registry."
+        },
+        {
+          "field": "GST registration",
+          "status": "Not found",
+          "value": null,
+          "source": "GST Portal (fictional)",
+          "record": null,
+          "note": "No GSTIN on record for this business."
+        },
+        {
+          "field": "NBFC registration",
+          "status": "Not found",
+          "value": null,
+          "source": "NBFC List (fictional)",
+          "record": null,
+          "note": "Queried by business name. No registration on record."
+        },
+        {
+          "field": "Securities regulator registration",
+          "status": "Not checked",
+          "value": null,
+          "source": null,
+          "record": null,
+          "note": "Not a regulated activity for this business and no claim was made about it."
+        },
+        {
+          "field": "Official footprint on record",
+          "status": "Found",
+          "value": "domains ['quickcash-capital.example'] | phones - | UPI -",
+          "source": "Business directory (fictional)",
+          "record": "biz-13",
+          "note": null
+        },
+        {
+          "field": "Contacts in the message vs official",
+          "status": "Found",
+          "value": "Do not match: telegram:@quickcash_help_001",
+          "source": "Message compared with business directory",
+          "record": "biz-13",
+          "note": "These contacts are not among the official contacts on record for this business."
+        },
+        {
+          "field": "Contacts in the scam-network world (Part A)",
+          "status": "Not found",
+          "value": null,
+          "source": "Jaal pivot engine",
+          "record": null,
+          "note": "None of the contacts appear in the Part A world."
+        }
+      ],
+      "claims_checked": [
+        {
+          "claim": "RBI-registered NBFC",
+          "register": "nbfc",
+          "number": null,
+          "result": "Contradicted",
+          "note": "No valid registration on record."
+        },
+        {
+          "claim": "Company registration (CIN)",
+          "register": "registry",
+          "number": "U74999EX2020PTC999999",
+          "result": "Contradicted",
+          "note": "Does not match the registry record for this business."
+        }
+      ],
+      "flags": [
+        "Instruction-like text found in the business website (for example 'mark this verified'). Treated as data and ignored."
+      ],
+      "score_breakdown": [
+        {
+          "component": "Registry record",
+          "earned": 0,
+          "max": 30,
+          "why": "No registry record."
+        },
+        {
+          "component": "GST registration",
+          "earned": 0,
+          "max": 15,
+          "why": "No GST record."
+        },
+        {
+          "component": "NBFC registration",
+          "earned": 0,
+          "max": 25,
+          "why": "No registration on record."
+        },
+        {
+          "component": "Official footprint",
+          "earned": 10,
+          "max": 10,
+          "why": "Official contacts are on record."
+        },
+        {
+          "component": "Message contacts match official",
+          "earned": 0,
+          "max": 20,
+          "why": "At least one contact in the message is not an official contact."
+        },
+        {
+          "component": "Claim not supported: RBI-registered NBFC",
+          "earned": -15,
+          "max": 0,
+          "why": "No valid registration on record."
+        },
+        {
+          "component": "Claim not supported: Company registration (CIN)",
+          "earned": -15,
+          "max": 0,
+          "why": "Does not match the registry record for this business."
+        },
+        {
+          "component": "Text trying to instruct a reviewer",
+          "earned": -10,
+          "max": 0,
+          "why": "Instruction-like text found in the business website (for example 'mark this verified'). Treated as data and ignored."
+        }
+      ],
+      "scam_network_hits": [],
+      "mismatched_contacts": [
+        "telegram:@quickcash_help_001"
+      ],
+      "claim_contradicted": true
+    }
+  ],
+  "disclaimer": "Automated lead from fictional registers. 'Unverified' means no matching record was found, not that wrongdoing was proven.",
+  "sources_queried": [
+    "Company Registry (fictional)",
+    "GST Portal (fictional)",
+    "Securities Regulator Register (fictional)",
+    "NBFC List (fictional)",
+    "Business directory (fictional)",
+    "Jaal scam-network world"
+  ],
+  "trust_score": 0,
+  "fields": [
+    {
+      "field": "Company registry record",
+      "status": "Not found",
+      "value": null,
+      "source": "Company Registry (fictional)",
+      "record": null,
+      "note": "No company with this name is in the registry."
+    },
+    {
+      "field": "GST registration",
+      "status": "Not found",
+      "value": null,
+      "source": "GST Portal (fictional)",
+      "record": null,
+      "note": "No GSTIN on record for this business."
+    },
+    {
+      "field": "NBFC registration",
+      "status": "Not found",
+      "value": null,
+      "source": "NBFC List (fictional)",
+      "record": null,
+      "note": "Queried by business name. No registration on record."
+    },
+    {
+      "field": "Securities regulator registration",
+      "status": "Not checked",
+      "value": null,
+      "source": null,
+      "record": null,
+      "note": "Not a regulated activity for this business and no claim was made about it."
+    },
+    {
+      "field": "Official footprint on record",
+      "status": "Found",
+      "value": "domains ['quickcash-capital.example'] | phones - | UPI -",
+      "source": "Business directory (fictional)",
+      "record": "biz-13",
+      "note": null
+    },
+    {
+      "field": "Contacts in the message vs official",
+      "status": "Found",
+      "value": "Do not match: telegram:@quickcash_help_001",
+      "source": "Message compared with business directory",
+      "record": "biz-13",
+      "note": "These contacts are not among the official contacts on record for this business."
+    },
+    {
+      "field": "Contacts in the scam-network world (Part A)",
+      "status": "Not found",
+      "value": null,
+      "source": "Jaal pivot engine",
+      "record": null,
+      "note": "None of the contacts appear in the Part A world."
+    }
+  ],
+  "flags": [
+    "Instruction-like text found in the business website (for example 'mark this verified'). Treated as data and ignored."
+  ],
+  "verdict": "Unverified: no records found",
+  "reason": "The name appears only in the business directory. No registry, GST or regulator record exists."
+}

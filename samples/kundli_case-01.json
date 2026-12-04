@@ -1,0 +1,244 @@
+{
+  "query": "URGENT: join the SEBI-registered Bharat Securities Ltd VIP tips group. Guaranteed returns, 100% profit on every call! Registration fee to parcel.support78@exampleupi. Call +91-00000-57931. SEBI Reg No INB-EX-2999. Visit hxxp://bharat-securities-vip[.]example",
+  "input_kind": "message",
+  "contacts_found": {
+    "domains": [
+      "bharat-securities-vip.example"
+    ],
+    "phones": [
+      "+91-00000-57931"
+    ],
+    "upi": [
+      "parcel.support78@exampleupi"
+    ],
+    "telegram": []
+  },
+  "claims_made": [
+    "SEBI-registered (INB-EX-2999)"
+  ],
+  "risk_cues": [
+    "guaranteed returns",
+    "100% profit",
+    "pay a fee to a UPI handle",
+    "urgency",
+    "insider or VIP tips"
+  ],
+  "candidates": [
+    {
+      "business": "Bharat Securities Ltd",
+      "business_id": "biz-02",
+      "trust_score": 0,
+      "fields": [
+        {
+          "field": "Company registry record",
+          "status": "Found",
+          "value": "U74999EX2009PLC000002 | status Active | incorporated 2009 | Delhi, Delhi",
+          "source": "Company Registry (fictional)",
+          "record": "U74999EX2009PLC000002",
+          "note": null
+        },
+        {
+          "field": "GST registration",
+          "status": "Found",
+          "value": "00EXAMP0002X1Z5 | Active",
+          "source": "GST Portal (fictional)",
+          "record": "00EXAMP0002X1Z5",
+          "note": null
+        },
+        {
+          "field": "Securities regulator registration",
+          "status": "Found",
+          "value": "INB-EX-2002 | Stock Broker | Valid",
+          "source": "Securities Regulator Register (fictional)",
+          "record": "INB-EX-2002",
+          "note": null
+        },
+        {
+          "field": "NBFC registration",
+          "status": "Not checked",
+          "value": null,
+          "source": null,
+          "record": null,
+          "note": "Not a regulated activity for this business and no claim was made about it."
+        },
+        {
+          "field": "Official footprint on record",
+          "status": "Found",
+          "value": "domains ['bharatsecurities.example'] | phones ['+91-00000-92002'] | UPI ['bharatsec@exampleupi']",
+          "source": "Business directory (fictional)",
+          "record": "biz-02",
+          "note": null
+        },
+        {
+          "field": "Contacts in the message vs official",
+          "status": "Found",
+          "value": "Do not match: bharat-securities-vip.example, +91-00000-57931, parcel.support78@exampleupi",
+          "source": "Message compared with business directory",
+          "record": "biz-02",
+          "note": "These contacts are not among the official contacts on record for this business."
+        },
+        {
+          "field": "Contacts in the scam-network world (Part A)",
+          "status": "Found",
+          "value": "+91-00000-57931 linked to 28 domains (E-challan / traffic fine); parcel.support78@exampleupi linked to 27 domains (Courier / parcel fee)",
+          "source": "Jaal pivot engine",
+          "record": null,
+          "note": "Shared infrastructure only; not proof of who operates it."
+        }
+      ],
+      "claims_checked": [
+        {
+          "claim": "SEBI-registered",
+          "register": "securities",
+          "number": "INB-EX-2999",
+          "result": "Contradicted",
+          "note": "The number quoted (INB-EX-2999) is not the one on record (INB-EX-2002)."
+        }
+      ],
+      "flags": [],
+      "score_breakdown": [
+        {
+          "component": "Registry record",
+          "earned": 30,
+          "max": 30,
+          "why": "Status is Active."
+        },
+        {
+          "component": "GST registration",
+          "earned": 15,
+          "max": 15,
+          "why": "GST status is Active."
+        },
+        {
+          "component": "Securities regulator registration",
+          "earned": 25,
+          "max": 25,
+          "why": "Registration status is Valid."
+        },
+        {
+          "component": "Official footprint",
+          "earned": 10,
+          "max": 10,
+          "why": "Official contacts are on record."
+        },
+        {
+          "component": "Message contacts match official",
+          "earned": 0,
+          "max": 20,
+          "why": "At least one contact in the message is not an official contact."
+        },
+        {
+          "component": "Claim not supported: SEBI-registered",
+          "earned": -15,
+          "max": 0,
+          "why": "The number quoted (INB-EX-2999) is not the one on record (INB-EX-2002)."
+        },
+        {
+          "component": "Contacts do not match a registered business",
+          "earned": -25,
+          "max": 0,
+          "why": "The message names a registered business but lists contacts that are not its own."
+        },
+        {
+          "component": "Contact appears in a likely scam network",
+          "earned": -40,
+          "max": 0,
+          "why": "2 contact(s) link to domains in the Part A world."
+        }
+      ],
+      "scam_network_hits": [
+        {
+          "contact": "+91-00000-57931",
+          "type": "phones",
+          "linked_domains": 28,
+          "confidence": 0.737,
+          "theme": "E-challan / traffic fine"
+        },
+        {
+          "contact": "parcel.support78@exampleupi",
+          "type": "upi",
+          "linked_domains": 27,
+          "confidence": 0.759,
+          "theme": "Courier / parcel fee"
+        }
+      ],
+      "mismatched_contacts": [
+        "bharat-securities-vip.example",
+        "+91-00000-57931",
+        "parcel.support78@exampleupi"
+      ],
+      "claim_contradicted": true
+    }
+  ],
+  "disclaimer": "Automated lead from fictional registers. 'Unverified' means no matching record was found, not that wrongdoing was proven.",
+  "sources_queried": [
+    "Company Registry (fictional)",
+    "GST Portal (fictional)",
+    "Securities Regulator Register (fictional)",
+    "NBFC List (fictional)",
+    "Business directory (fictional)",
+    "Jaal scam-network world"
+  ],
+  "trust_score": 0,
+  "fields": [
+    {
+      "field": "Company registry record",
+      "status": "Found",
+      "value": "U74999EX2009PLC000002 | status Active | incorporated 2009 | Delhi, Delhi",
+      "source": "Company Registry (fictional)",
+      "record": "U74999EX2009PLC000002",
+      "note": null
+    },
+    {
+      "field": "GST registration",
+      "status": "Found",
+      "value": "00EXAMP0002X1Z5 | Active",
+      "source": "GST Portal (fictional)",
+      "record": "00EXAMP0002X1Z5",
+      "note": null
+    },
+    {
+      "field": "Securities regulator registration",
+      "status": "Found",
+      "value": "INB-EX-2002 | Stock Broker | Valid",
+      "source": "Securities Regulator Register (fictional)",
+      "record": "INB-EX-2002",
+      "note": null
+    },
+    {
+      "field": "NBFC registration",
+      "status": "Not checked",
+      "value": null,
+      "source": null,
+      "record": null,
+      "note": "Not a regulated activity for this business and no claim was made about it."
+    },
+    {
+      "field": "Official footprint on record",
+      "status": "Found",
+      "value": "domains ['bharatsecurities.example'] | phones ['+91-00000-92002'] | UPI ['bharatsec@exampleupi']",
+      "source": "Business directory (fictional)",
+      "record": "biz-02",
+      "note": null
+    },
+    {
+      "field": "Contacts in the message vs official",
+      "status": "Found",
+      "value": "Do not match: bharat-securities-vip.example, +91-00000-57931, parcel.support78@exampleupi",
+      "source": "Message compared with business directory",
+      "record": "biz-02",
+      "note": "These contacts are not among the official contacts on record for this business."
+    },
+    {
+      "field": "Contacts in the scam-network world (Part A)",
+      "status": "Found",
+      "value": "+91-00000-57931 linked to 28 domains (E-challan / traffic fine); parcel.support78@exampleupi linked to 27 domains (Courier / parcel fee)",
+      "source": "Jaal pivot engine",
+      "record": null,
+      "note": "Shared infrastructure only; not proof of who operates it."
+    }
+  ],
+  "flags": [],
+  "verdict": "Likely impersonation",
+  "reason": "The message names a registered business but its contacts are not that business's own and at least one contact links to domains in the scam-network world."
+}

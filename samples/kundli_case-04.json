@@ -1,0 +1,202 @@
+{
+  "query": "Sunrise Traders Pvt Ltd",
+  "input_kind": "name",
+  "contacts_found": {
+    "domains": [],
+    "phones": [],
+    "upi": [],
+    "telegram": []
+  },
+  "claims_made": [],
+  "risk_cues": [],
+  "candidates": [
+    {
+      "business": "Sunrise Traders Pvt Ltd",
+      "business_id": "biz-04",
+      "trust_score": 100,
+      "fields": [
+        {
+          "field": "Company registry record",
+          "status": "Found",
+          "value": "U74999EX2012PTC000004 | status Active | incorporated 2012 | Delhi, Delhi",
+          "source": "Company Registry (fictional)",
+          "record": "U74999EX2012PTC000004",
+          "note": null
+        },
+        {
+          "field": "GST registration",
+          "status": "Found",
+          "value": "00EXAMP0004X1Z5 | Active",
+          "source": "GST Portal (fictional)",
+          "record": "00EXAMP0004X1Z5",
+          "note": null
+        },
+        {
+          "field": "Securities regulator registration",
+          "status": "Not checked",
+          "value": null,
+          "source": null,
+          "record": null,
+          "note": "Not a regulated activity for this business and no claim was made about it."
+        },
+        {
+          "field": "NBFC registration",
+          "status": "Not checked",
+          "value": null,
+          "source": null,
+          "record": null,
+          "note": "Not a regulated activity for this business and no claim was made about it."
+        },
+        {
+          "field": "Official footprint on record",
+          "status": "Found",
+          "value": "domains ['sunrisetraders-delhi.example'] | phones ['+91-00000-94004'] | UPI -",
+          "source": "Business directory (fictional)",
+          "record": "biz-04",
+          "note": null
+        },
+        {
+          "field": "Contacts in the message vs official",
+          "status": "Not checked",
+          "value": null,
+          "source": null,
+          "record": null,
+          "note": "The input has no domain, phone, UPI handle or channel to compare."
+        },
+        {
+          "field": "Contacts in the scam-network world (Part A)",
+          "status": "Not checked",
+          "value": null,
+          "source": null,
+          "record": null,
+          "note": "No contacts to check."
+        }
+      ],
+      "claims_checked": [],
+      "flags": [],
+      "score_breakdown": [
+        {
+          "component": "Registry record",
+          "earned": 30,
+          "max": 30,
+          "why": "Status is Active."
+        },
+        {
+          "component": "GST registration",
+          "earned": 15,
+          "max": 15,
+          "why": "GST status is Active."
+        },
+        {
+          "component": "Official footprint",
+          "earned": 10,
+          "max": 10,
+          "why": "Official contacts are on record."
+        }
+      ],
+      "scam_network_hits": [],
+      "mismatched_contacts": [],
+      "claim_contradicted": false
+    },
+    {
+      "business": "Sunrise Traders Pvt Ltd",
+      "business_id": "biz-05",
+      "trust_score": 100,
+      "fields": [
+        {
+          "field": "Company registry record",
+          "status": "Found",
+          "value": "U74999EX2016PTC000005 | status Active | incorporated 2016 | Surat, Gujarat",
+          "source": "Company Registry (fictional)",
+          "record": "U74999EX2016PTC000005",
+          "note": null
+        },
+        {
+          "field": "GST registration",
+          "status": "Found",
+          "value": "00EXAMP0005X1Z5 | Active",
+          "source": "GST Portal (fictional)",
+          "record": "00EXAMP0005X1Z5",
+          "note": null
+        },
+        {
+          "field": "Securities regulator registration",
+          "status": "Not checked",
+          "value": null,
+          "source": null,
+          "record": null,
+          "note": "Not a regulated activity for this business and no claim was made about it."
+        },
+        {
+          "field": "NBFC registration",
+          "status": "Not checked",
+          "value": null,
+          "source": null,
+          "record": null,
+          "note": "Not a regulated activity for this business and no claim was made about it."
+        },
+        {
+          "field": "Official footprint on record",
+          "status": "Found",
+          "value": "domains ['sunrisetraders-surat.example'] | phones ['+91-00000-94005'] | UPI -",
+          "source": "Business directory (fictional)",
+          "record": "biz-05",
+          "note": null
+        },
+        {
+          "field": "Contacts in the message vs official",
+          "status": "Not checked",
+          "value": null,
+          "source": null,
+          "record": null,
+          "note": "The input has no domain, phone, UPI handle or channel to compare."
+        },
+        {
+          "field": "Contacts in the scam-network world (Part A)",
+          "status": "Not checked",
+          "value": null,
+          "source": null,
+          "record": null,
+          "note": "No contacts to check."
+        }
+      ],
+      "claims_checked": [],
+      "flags": [],
+      "score_breakdown": [
+        {
+          "component": "Registry record",
+          "earned": 30,
+          "max": 30,
+          "why": "Status is Active."
+        },
+        {
+          "component": "GST registration",
+          "earned": 15,
+          "max": 15,
+          "why": "GST status is Active."
+        },
+        {
+          "component": "Official footprint",
+          "earned": 10,
+          "max": 10,
+          "why": "Official contacts are on record."
+        }
+      ],
+      "scam_network_hits": [],
+      "mismatched_contacts": [],
+      "claim_contradicted": false
+    }
+  ],
+  "disclaimer": "Automated lead from fictional registers. 'Unverified' means no matching record was found, not that wrongdoing was proven.",
+  "sources_queried": [
+    "Company Registry (fictional)",
+    "GST Portal (fictional)",
+    "Securities Regulator Register (fictional)",
+    "NBFC List (fictional)",
+    "Business directory (fictional)",
+    "Jaal scam-network world"
+  ],
+  "trust_score": null,
+  "verdict": "Ambiguous name",
+  "reason": "2 different businesses share this name (biz-04, biz-05). They were not merged. Add the city, CIN or GSTIN to pick one."
+}
