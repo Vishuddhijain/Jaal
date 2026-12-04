@@ -6,6 +6,8 @@
 
 **Scam Graph Track · EnfoldAI × JIIT Noida · 4 Dec 2026**
 
+### [▶ Live demo: jaal-scam-graph.streamlit.app](https://jaal-scam-graph.streamlit.app/)
+
 ![Parts](https://img.shields.io/badge/parts-A%20%2B%20B%20%2B%20C%20%2B%20D-2ea44f)
 ![B-cubed F1](https://img.shields.io/badge/Part%20B%20F1-0.915-1f6feb)
 ![Held-out F1](https://img.shields.io/badge/held--out%20F1-0.88--0.94-1f6feb)
@@ -43,7 +45,11 @@ So Jaal follows the strong evidence, **shows the weak evidence but refuses to fo
 
 ---
 
-## Run it
+## Try it
+
+**Hosted app:** <https://jaal-scam-graph.streamlit.app/> (runs on the fictional world only; free hosting may need a few seconds to wake up).
+
+## Run it locally
 
 ```bash
 pip install -r requirements.txt
@@ -293,4 +299,4 @@ tests/test_jaal.py      38 tests
 
 **Stack:** Python · NetworkX · Streamlit · PyVis · ReportLab · pytest. Built from scratch for this hackathon; no pre-existing project was used.
 
-<!-- TODO before submitting: add hosted link, demo video and team names here. -->
+<!-- TODO: add demo video link and team names here. -->
